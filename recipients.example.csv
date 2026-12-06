@@ -1,0 +1,4 @@
+email,name,company,cta_url,template,skip
+jane.doe@example.com,Jane Doe,Example Ltd,https://example.com/book?ref=jane,,
+john.smith@example.org,John Smith,Sample & Co,https://example.com/book?ref=john,templates/follow-up.html,
+alex@example.net,Alex,Demo Group,https://example.com/book?ref=alex,,yes

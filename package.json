@@ -1,0 +1,15 @@
+{
+  "name": "smtp-campaign-mailer",
+  "version": "1.0.0",
+  "description": "Send personalised HTML emails from a CSV through any SMTP mailbox, on a schedule, under your provider's rate limit, with an optional copy in your Sent folder.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Muhammad Tahir",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "dry-run": "node send.mjs recipients.csv",
+    "test": "node --test test/*.test.mjs"
+  },
+  "keywords": ["email", "smtp", "csv", "mail-merge", "nodemailer", "bulk-email", "html-email"],
+  "dependencies": { "nodemailer": "^10.6.3" }
+}

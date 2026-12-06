@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" xmlns="http://www.w3.org/1999/xhtml" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:o="urn:schemas-microsoft-com:office:office">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="x-apple-disable-message-reformatting">
+  <meta name="format-detection" content="telephone=no, date=no, address=no, email=no, url=no">
+  <meta name="color-scheme" content="light dark">
+  <meta name="supported-color-schemes" content="light dark">
+  <title>An invitation for you</title>
+  <!--
+    Example template for smtp-campaign-mailer.
+    Placeholders are written in double curly braces. In this file: first_name, company, cta_url (CSV columns);
+    brand_name, brand_url, contact_email (VAR_ lines in .env); unsubscribe_url (built in).
+    Add "|url" after a name to URL-encode it, or "|raw" to insert it unescaped (see README).
+    Edit the wording, colours (search for #1668e3) and the numbers block freely.
+  -->
+  <!--[if mso]>
+  <noscript><xml><o:OfficeDocumentSettings><o:AllowPNG/><o:PixelsPerInch>96</o:PixelsPerInch></o:OfficeDocumentSettings></xml></noscript>
+  <style>table, td, p, a, h1, span { font-family: Arial, Helvetica, sans-serif !important; }</style>
+  <![endif]-->
+  <!-- The layout works without these styles (some apps strip them); they only fine-tune phones and dark mode. -->
+  <style>
+    :root { color-scheme: light dark; supported-color-schemes: light dark; }
+    body { margin: 0 !important; padding: 0 !important; width: 100% !important; -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; }
+    table, td { mso-table-lspace: 0pt; mso-table-rspace: 0pt; }
+    a[x-apple-data-detectors] { color: inherit !important; text-decoration: none !important; font-size: inherit !important; font-family: inherit !important; font-weight: inherit !important; line-height: inherit !important; }
+    u + #body a { color: inherit; text-decoration: none; font-size: inherit; font-family: inherit; font-weight: inherit; line-height: inherit; }
+    @media only screen and (max-width: 600px) {
+      .outer-pad { padding: 0 !important; }
+      .card { border-radius: 0 !important; }
+      .px { padding-left: 22px !important; padding-right: 22px !important; }
+      .h1 { font-size: 30px !important; line-height: 36px !important; }
+      .stat-num { font-size: 24px !important; line-height: 30px !important; }
+      .btn-table, .btn-td { width: 100% !important; }
+      .btn-a { display: block !important; }
+    }
+  </style>
+  <style>
+    @media (prefers-color-scheme: dark) {
+      .dm-page { background-color: #070f1a !important; }
+      .dm-card { background-color: #0f1a28 !important; }
+      .dm-hero { background-color: #0b1d33 !important; }
+      .dm-box { background-color: #13233a !important; border-color: #24384f !important; }
+      .dm-line { border-color: #24384f !important; }
+      .dm-pill { background-color: #13233a !important; color: #9fd0ff !important; }
+      .dm-text { color: #e8eef6 !important; }
+      .dm-text-2 { color: #b1bfcf !important; }
+      .dm-accent { color: #6fb8ff !important; }
+    }
+  </style>
+  <style>
+    [data-ogsb] .dm-page { background-color: #070f1a !important; }
+    [data-ogsb] .dm-card { background-color: #0f1a28 !important; }
+    [data-ogsb] .dm-box { background-color: #13233a !important; }
+    [data-ogsc] .dm-text { color: #e8eef6 !important; }
+    [data-ogsc] .dm-text-2 { color: #b1bfcf !important; }
+    [data-ogsc] .dm-accent { color: #6fb8ff !important; }
+  </style>
+</head>
+<body id="body" class="dm-page" style="margin:0; padding:0; width:100%; background-color:#eef3f9; word-spacing:normal;">
+  <!-- Inbox preview text -->
+  <div style="display:none; font-size:1px; line-height:1px; max-height:0; max-width:0; opacity:0; overflow:hidden; mso-hide:all;">
+    A quick note for {{company}}, and an invitation to book a call.
+    &#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;
+  </div>
+  <div role="article" aria-roledescription="email" aria-label="An invitation for you" lang="en">
+  <table role="presentation" class="dm-page" width="100%" cellspacing="0" cellpadding="0" border="0" style="width:100%; background-color:#eef3f9; border-collapse:collapse;">
+    <tr>
+      <td class="outer-pad" align="center" style="padding:28px 12px;">
+        <!--[if mso]><table role="presentation" align="center" width="600" cellspacing="0" cellpadding="0" border="0" style="width:600px;"><tr><td><![endif]-->
+        <table role="presentation" class="card dm-card" align="center" width="100%" cellspacing="0" cellpadding="0" border="0" style="width:100%; max-width:600px; margin:0 auto; background-color:#ffffff; border-collapse:collapse; border-radius:16px; overflow:hidden;">
+
+          <!-- HEADER: text wordmark (swap for an <img> logo if you have one hosted) -->
+          <tr>
+            <td class="px dm-hero" bgcolor="#e8f3ff" style="padding:22px 40px 0 40px; background-color:#e8f3ff; font-family:Arial, Helvetica, sans-serif;">
+              <table role="presentation" align="left" cellspacing="0" cellpadding="0" border="0" style="border-collapse:collapse;"><tr><td style="padding:4px 16px 0 0;">
+                <a class="dm-text" href="{{brand_url}}" target="_blank" style="font-family:Arial, Helvetica, sans-serif; font-size:20px; line-height:26px; font-weight:800; color:#0d1b2e; text-decoration:none;">{{brand_name}}</a>
+              </td></tr></table>
+              <table role="presentation" align="right" cellspacing="0" cellpadding="0" border="0" style="border-collapse:collapse;"><tr><td style="padding:2px 0 0 0;">
+                <span class="dm-pill" style="display:inline-block; padding:6px 12px; background-color:#ffffff; border-radius:999px; font-family:Arial, Helvetica, sans-serif; font-size:12px; line-height:16px; font-weight:700; letter-spacing:0.4px; color:#1668e3;">INVITATION</span>
+              </td></tr></table>
+            </td>
+          </tr>
+
+          <!-- HERO -->
+          <tr>
+            <td class="px dm-hero" bgcolor="#e8f3ff" style="padding:26px 40px 34px 40px; background-color:#e8f3ff; font-family:Arial, Helvetica, sans-serif;">
+              <h1 class="h1 dm-text" style="margin:0; font-size:36px; line-height:42px; font-weight:800; color:#0d1b2e; mso-line-height-rule:exactly;">Let&rsquo;s talk.</h1>
+              <p class="dm-text-2" style="margin:14px 0 24px 0; font-size:17px; line-height:26px; color:#46566b;">We&rsquo;d like to show {{company}} what we&rsquo;ve been building. It takes 15 minutes.</p>
+              <table role="presentation" class="btn-table" cellspacing="0" cellpadding="0" border="0" style="border-collapse:separate;">
+                <tr>
+                  <td class="btn-td" align="center" bgcolor="#1668e3" style="background-color:#1668e3; border-radius:999px;">
+                    <!--[if mso]>
+                    <v:roundrect xmlns:v="urn:schemas-microsoft-com:vml" xmlns:w="urn:schemas-microsoft-com:office:word" href="{{cta_url}}" style="height:48px; v-text-anchor:middle; width:230px;" arcsize="50%" stroke="f" fillcolor="#1668e3">
+                      <w:anchorlock/>
+                      <center style="color:#ffffff; font-family:Arial, Helvetica, sans-serif; font-size:16px; font-weight:bold;">Book a call &rarr;</center>
+                    </v:roundrect>
+                    <![endif]-->
+                    <!--[if !mso]><!-->
+                    <a class="btn-a" href="{{cta_url}}" target="_blank" style="display:inline-block; padding:14px 30px; font-family:Arial, Helvetica, sans-serif; font-size:16px; line-height:20px; font-weight:700; color:#ffffff; text-decoration:none; border-radius:999px; background-color:#1668e3;">Book a call &rarr;</a>
+                    <!--<![endif]-->
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- LETTER -->
+          <tr>
+            <td class="px dm-card" style="padding:32px 40px 18px 40px; background-color:#ffffff; font-family:Arial, Helvetica, sans-serif;">
+              <p class="dm-text" style="margin:0 0 12px 0; font-size:16px; line-height:25px; color:#0d1b2e;">Hi {{first_name}},</p>
+              <p class="dm-text-2" style="margin:0; font-size:16px; line-height:25px; color:#46566b;">Thanks for your interest in {{brand_name}}. Here&rsquo;s a short overview and a link to pick a time that suits you.</p>
+            </td>
+          </tr>
+
+          <!-- HIGHLIGHT BOX -->
+          <tr>
+            <td class="px dm-card" style="padding:6px 40px 26px 40px; background-color:#ffffff;">
+              <table role="presentation" class="dm-box" width="100%" cellspacing="0" cellpadding="0" border="0" style="border-collapse:separate; background-color:#f2f8ff; border:1px solid #d6e7fb; border-left:4px solid #1668e3; border-radius:10px;">
+                <tr>
+                  <td width="40" valign="top" style="width:40px; padding:18px 0 18px 18px;">
+                    <table role="presentation" cellspacing="0" cellpadding="0" border="0"><tr>
+                      <td align="center" valign="middle" bgcolor="#1668e3" style="width:28px; height:28px; background-color:#1668e3; border-radius:14px; font-family:Arial, Helvetica, sans-serif; font-size:15px; line-height:28px; font-weight:700; color:#ffffff;">&#10003;</td>
+                    </tr></table>
+                  </td>
+                  <td valign="top" style="padding:18px 20px 18px 12px; font-family:Arial, Helvetica, sans-serif;">
+                    <p class="dm-text" style="margin:0; font-size:16px; line-height:23px; font-weight:700; color:#0d1b2e;">What you get from the call</p>
+                    <p class="dm-text-2" style="margin:4px 0 0 0; font-size:15px; line-height:23px; color:#46566b;">A walkthrough tailored to {{company}}, answers to your questions, and clear next steps.</p>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- NUMBERS: 3 per row on desktop, 2 on phones, 1 if a mail app strips styles. Replace with your own figures. -->
+          <tr>
+            <td class="px dm-card" style="padding:4px 40px 8px 40px; background-color:#ffffff;">
+              <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" class="dm-line" style="border-collapse:collapse; border-top:1px solid #d6e7fb; border-bottom:1px solid #d6e7fb;">
+                <tr>
+                  <td align="center" style="padding:8px 0; font-size:0; line-height:0; text-align:center;"><!--[if mso]><table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0"><tr><td width="33%" valign="top"><![endif]-->
+                    <div style="display:inline-block; width:100%; max-width:150px; vertical-align:top; text-align:left;">
+                      <p class="stat-num dm-accent" style="margin:0; padding:12px 0 0 0; font-family:Arial, Helvetica, sans-serif; font-size:26px; line-height:32px; font-weight:700; color:#1668e3;">10,000+</p>
+                      <p class="dm-text-2" style="margin:2px 0 0 0; padding:0 0 12px 0; font-family:Arial, Helvetica, sans-serif; font-size:13px; line-height:18px; color:#6b7a8f;">customers</p>
+                    </div><!--[if mso]></td><td width="33%" valign="top"><![endif]-->
+                    <div style="display:inline-block; width:100%; max-width:150px; vertical-align:top; text-align:left;">
+                      <p class="stat-num dm-accent" style="margin:0; padding:12px 0 0 0; font-family:Arial, Helvetica, sans-serif; font-size:26px; line-height:32px; font-weight:700; color:#1668e3;">50+</p>
+                      <p class="dm-text-2" style="margin:2px 0 0 0; padding:0 0 12px 0; font-family:Arial, Helvetica, sans-serif; font-size:13px; line-height:18px; color:#6b7a8f;">countries</p>
+                    </div><!--[if mso]></td><td width="33%" valign="top"><![endif]-->
+                    <div style="display:inline-block; width:100%; max-width:150px; vertical-align:top; text-align:left;">
+                      <p class="stat-num dm-accent" style="margin:0; padding:12px 0 0 0; font-family:Arial, Helvetica, sans-serif; font-size:26px; line-height:32px; font-weight:700; color:#1668e3;">24/7</p>
+                      <p class="dm-text-2" style="margin:2px 0 0 0; padding:0 0 12px 0; font-family:Arial, Helvetica, sans-serif; font-size:13px; line-height:18px; color:#6b7a8f;">support</p>
+                    </div><!--[if mso]></td></tr></table><![endif]-->
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- CLOSE -->
+          <tr>
+            <td class="px dm-card" style="padding:26px 40px 34px 40px; background-color:#ffffff; font-family:Arial, Helvetica, sans-serif;">
+              <p class="dm-text-2" style="margin:0 0 18px 0; font-size:16px; line-height:25px; color:#46566b;">Pick a time that suits you. It takes a minute.</p>
+              <table role="presentation" class="btn-table" cellspacing="0" cellpadding="0" border="0" style="border-collapse:separate;">
+                <tr>
+                  <td class="btn-td" align="center" bgcolor="#1668e3" style="background-color:#1668e3; border-radius:999px;">
+                    <!--[if mso]>
+                    <v:roundrect xmlns:v="urn:schemas-microsoft-com:vml" xmlns:w="urn:schemas-microsoft-com:office:word" href="{{cta_url}}" style="height:48px; v-text-anchor:middle; width:230px;" arcsize="50%" stroke="f" fillcolor="#1668e3">
+                      <w:anchorlock/>
+                      <center style="color:#ffffff; font-family:Arial, Helvetica, sans-serif; font-size:16px; font-weight:bold;">Book a call &rarr;</center>
+                    </v:roundrect>
+                    <![endif]-->
+                    <!--[if !mso]><!-->
+                    <a class="btn-a" href="{{cta_url}}" target="_blank" style="display:inline-block; padding:14px 30px; font-family:Arial, Helvetica, sans-serif; font-size:16px; line-height:20px; font-weight:700; color:#ffffff; text-decoration:none; border-radius:999px; background-color:#1668e3;">Book a call &rarr;</a>
+                    <!--<![endif]-->
+                  </td>
+                </tr>
+              </table>
+              <p class="dm-text-2" style="margin:28px 0 0 0; font-size:15px; line-height:24px; color:#46566b;">Best regards,<br><strong class="dm-text" style="color:#0d1b2e;">{{brand_name}}</strong></p>
+              <p class="dm-text-2" style="margin:14px 0 0 0; font-size:14px; line-height:22px; color:#6b7a8f;">Prefer email? Just reply to this message.</p>
+            </td>
+          </tr>
+
+          <!-- FOOTER -->
+          <tr>
+            <td class="px" align="center" bgcolor="#0b1d33" style="padding:22px 40px 24px 40px; background-color:#0b1d33; text-align:center; font-family:Arial, Helvetica, sans-serif;">
+              <p style="margin:0; font-size:15px; line-height:22px; font-weight:700;"><a href="{{brand_url}}" target="_blank" style="color:#ffffff; text-decoration:none;">{{brand_name}}</a> <span style="color:#3d5574;">&nbsp;|&nbsp;</span> <a href="mailto:{{contact_email}}" style="color:#9fd0ff; text-decoration:none; font-weight:400;">{{contact_email}}</a></p>
+              <p style="margin:10px 0 0 0; font-size:12px; line-height:18px; color:#9fb2c8;">You&rsquo;re receiving this email from {{brand_name}}. <a href="{{unsubscribe_url}}" style="color:#c9d6e6; text-decoration:underline;">Unsubscribe</a></p>
+            </td>
+          </tr>
+
+        </table>
+        <!--[if mso]></td></tr></table><![endif]-->
+      </td>
+    </tr>
+  </table>
+  </div>
+</body>
+</html>
